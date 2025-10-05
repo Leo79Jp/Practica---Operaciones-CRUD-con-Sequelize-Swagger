@@ -1,0 +1,66 @@
+### GET Products
+GET http://localhost:3000/products
+Accept: application/json
+
+### POST Products
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+      "ProductName": "Queso Parmesanos",
+      "CategoryID": 4,
+      "QuantityPerUnit": "10 unidades por paquete",
+      "UnitPrice": 12.99,
+      "UnitsInStock": 50,
+      "UnitsOnOrder": 20
+    }
+
+### POST Carga masiva de Productos
+POST http://localhost:3000/products/bulk
+Content-Type: application/json
+
+[
+  {
+      "productName": "Queso Brie",
+      "CategoryID": 4,
+      "QuantityPerUnit": "1 unidad",
+      "UnitPrice": 15.49,
+      "UnitsInStock": 30,
+      "UnitsOnOrder": 15
+    },
+    {
+      "productName": "Queso Gouda",
+      "CategoryID": 4,
+      "QuantityPerUnit": "250 g por unidad",
+      "UnitPrice": 9.99,
+      "UnitsInStock": 70,
+      "UnitsOnOrder": 10
+    },
+    {
+      "productName": "Chorizo Español",
+      "CategoryID": 6,
+      "QuantityPerUnit": "5 unidades por paquete",
+      "UnitPrice": 8.99,
+      "UnitsInStock": 40,
+      "UnitsOnOrder": 5
+    }
+]
+
+### GET Product By ID
+GET http://localhost:3000/products/114
+Accept: application/json
+
+### UPDATE Product By ID
+PUT http://localhost:3000/products/114
+Content-Type: application/json
+
+{
+  // update Product
+  "ProductName": "Queso Manchego La Pastora",
+  "UnitPrice": 10.50
+
+}
+
+### DELETE Product By ID
+DELETE http://localhost:3000/products/114
+  
